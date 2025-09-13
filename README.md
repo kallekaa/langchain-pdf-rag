@@ -1,0 +1,1 @@
+This repo is created based on langchain course - section "chat with pdf" using local faiss vectorstore
